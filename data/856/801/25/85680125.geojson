@@ -31,152 +31,20 @@
     "name:ara_x_preferred":[
         " \u0645\u0648\u0643\u0648\u0646\u0648"
     ],
-    "name:ara_x_variant":[
-        "\u0645\u0642\u0627\u0637\u0639\u0629 \u0645\u0648\u0643\u0648\u0646\u0648"
-    ],
-    "name:ben_x_preferred":[
-        "\u09ae\u09c1\u0995\u09c1\u09a8\u09cb \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:cat_x_preferred":[
-        "districte de Mukono"
-    ],
-    "name:ceb_x_preferred":[
-        "Mukono District"
-    ],
-    "name:dan_x_preferred":[
-        "Mukono District"
-    ],
-    "name:deu_x_preferred":[
-        "Distrikt Mukono"
-    ],
-    "name:ell_x_preferred":[
-        "\u039c\u03bf\u03c5\u03ba\u03cc\u03bd\u03bf"
-    ],
     "name:eng_x_preferred":[
-        "Mukono"
-    ],
-    "name:eng_x_variant":[
-        "Mukono District"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u0627\u062d\u06cc\u0647 \u0645\u0648\u06a9\u0648\u0646\u0648"
+        "Buvuma"
     ],
     "name:fin_x_preferred":[
         "Mukonon kaupunginosa"
     ],
-    "name:fra_x_preferred":[
-        "Mukono"
-    ],
     "name:glg_x_preferred":[
         "Distrito Mukono"
-    ],
-    "name:guj_x_preferred":[
-        "\u0aae\u0ac1\u0a95\u0acb\u0aa8\u0acb \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
-    ],
-    "name:heb_x_preferred":[
-        "\u05de\u05d7\u05d5\u05d6 \u05de\u05d5\u05e7\u05d5\u05e0\u05d5"
-    ],
-    "name:hin_x_preferred":[
-        "\u092e\u0941\u0915\u094b\u0928\u094b \u091c\u093f\u0932\u093e"
     ],
     "name:hun_x_preferred":[
         "Buvuma"
     ],
-    "name:ind_x_preferred":[
-        "Distrik Mukono"
-    ],
-    "name:ita_x_preferred":[
-        "Mukono"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30e0\u30b3\u30ce\u770c"
-    ],
-    "name:kan_x_preferred":[
-        "\u0cae\u0cc1\u0c95\u0cca\u0ca8\u0cca \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
     "name:kor_x_preferred":[
         "\ubb34\ucf54\ub178 \uad6c"
-    ],
-    "name:kor_x_variant":[
-        "\ubb34\ucf54\ub178\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Mukono distrikts"
-    ],
-    "name:lit_x_preferred":[
-        "Mukono apskritis"
-    ],
-    "name:lug_x_preferred":[
-        "Mukono"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d2e\u0d41\u0d15\u0d41\u0d23\u0d4a \u0d1c\u0d3f\u0d32\u0d4d\u0d32"
-    ],
-    "name:mar_x_preferred":[
-        "\u092e\u0941\u0915\u094b\u0928\u093e \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:msa_x_preferred":[
-        "Mukono District"
-    ],
-    "name:nan_x_preferred":[
-        "Mukono Ko\u0101n"
-    ],
-    "name:nld_x_preferred":[
-        "Mukono"
-    ],
-    "name:nob_x_preferred":[
-        "Mukono"
-    ],
-    "name:pol_x_preferred":[
-        "Dystrykt Mukono"
-    ],
-    "name:por_x_preferred":[
-        "Mukono"
-    ],
-    "name:ron_x_preferred":[
-        "Districtul Mukono"
-    ],
-    "name:rus_x_preferred":[
-        "\u041c\u0443\u043a\u043e\u043d\u043e"
-    ],
-    "name:sin_x_preferred":[
-        "\u0db8\u0dd4\u0d9a\u0ddc\u0db1\u0ddd \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Distrito de Mukono"
-    ],
-    "name:swa_x_preferred":[
-        "Wilaya ya Mukono"
-    ],
-    "name:swe_x_preferred":[
-        "Mukono"
-    ],
-    "name:tam_x_preferred":[
-        "\u0bae\u0bc1\u0b95\u0bcb\u0ba9\u0bcb \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c2e\u0c41\u0c15\u0c4b\u0c28\u0c4b \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e21\u0e39\u0e42\u0e04\u0e42\u0e19"
-    ],
-    "name:tur_x_preferred":[
-        "Mukona District"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0420\u0430\u0439\u043e\u043d \u041c\u0443\u043a\u043e\u043d\u043e"
-    ],
-    "name:urd_x_preferred":[
-        "\u0645\u0648\u06a9\u0648\u0646\u0648 \u0636\u0644\u0639"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1eadn Mukono"
-    ],
-    "name:zho_x_preferred":[
-        "\u7a46\u79d1\u8afe\u5340"
-    ],
-    "name:zul_x_preferred":[
-        "Mukono District"
     ],
     "qs:a0":"Uganda",
     "qs:a0_lc":"UG",
@@ -219,12 +87,13 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"UGF2",
+        "gn:id":8030576,
         "gp:id":20070438,
         "hasc:id":"UG.BV",
         "iso:code":"UG-120",
         "iso:id":"UG-120",
         "unlc:id":"UG-120",
-        "wd:id":"Q1151066"
+        "wd:id":"Q3321608"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"UG",
@@ -248,7 +117,7 @@
         "swa",
         "eng"
     ],
-    "wof:lastmodified":1695884918,
+    "wof:lastmodified":1796118347,
     "wof:name":"Buvuma",
     "wof:parent_id":85632625,
     "wof:placetype":"region",

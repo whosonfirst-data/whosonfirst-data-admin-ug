@@ -31,152 +31,23 @@
     "name:ara_x_preferred":[
         " \u0645\u0648\u0631\u0648\u062a\u0648"
     ],
-    "name:ara_x_variant":[
-        "\u0645\u0642\u0627\u0637\u0639\u0629 \u0645\u0648\u0631\u0648\u062a\u0648"
-    ],
-    "name:ben_x_preferred":[
-        "\u09ae\u09c1\u09b0\u09cb\u09a4\u09c1 \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:ceb_x_preferred":[
-        "Moroto District"
-    ],
-    "name:dan_x_preferred":[
-        "Moroto District"
-    ],
-    "name:deu_x_preferred":[
-        "Moroto-Distrikt"
-    ],
-    "name:ell_x_preferred":[
-        "\u039c\u03bf\u03c1\u03cc\u03c4\u03bf"
-    ],
     "name:eng_x_preferred":[
-        "Moroto"
-    ],
-    "name:eng_x_variant":[
-        "Moroto District"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u0627\u062d\u06cc\u0647 \u0645\u0648\u0631\u0648\u062a\u0648"
-    ],
-    "name:fin_x_preferred":[
-        "Moroton piirikunta"
-    ],
-    "name:fra_x_preferred":[
-        "Moroto"
+        "Napak"
     ],
     "name:glg_x_preferred":[
         "Distrito Moroto"
     ],
-    "name:guj_x_preferred":[
-        "\u0aae\u0acb\u0ab0\u0acb\u0a9f\u0acb \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
-    ],
     "name:heb_x_preferred":[
         "\u05e0\u05d0\u05e4\u05e7"
-    ],
-    "name:heb_x_variant":[
-        "\u05de\u05d7\u05d5\u05d6 \u05de\u05d5\u05e8\u05d5\u05d8\u05d5"
-    ],
-    "name:hin_x_preferred":[
-        "\u092e\u094b\u0930\u094b\u091f\u094b \u091c\u093f\u0932\u093e"
     ],
     "name:hun_x_preferred":[
         "Napak"
     ],
-    "name:ind_x_preferred":[
-        "Distrik Moroto"
-    ],
-    "name:ita_x_preferred":[
-        "Moroto"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30e2\u30ed\u30c8\u770c"
-    ],
-    "name:kan_x_preferred":[
-        "\u0cae\u0cca\u0cb0\u0cca\u0c9f\u0cca \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
     "name:kor_x_preferred":[
         "\ubaa8\ub85c\ud1a0 \uad6c"
     ],
-    "name:kor_x_variant":[
-        "\ubaa8\ub85c\ud1a0\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Moroto distrikts"
-    ],
-    "name:lit_x_preferred":[
-        "Moroto apskritis"
-    ],
-    "name:lug_x_preferred":[
-        "Moroto"
-    ],
-    "name:mar_x_preferred":[
-        "\u092e\u094b\u0930\u094b\u0924\u094b \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:msa_x_preferred":[
-        "Moroto District"
-    ],
-    "name:nan_x_preferred":[
-        "Moroto Ko\u0101n"
-    ],
-    "name:nld_x_preferred":[
-        "Moroto"
-    ],
-    "name:nob_x_preferred":[
-        "Moroto"
-    ],
-    "name:pol_x_preferred":[
-        "Dystrykt Moroto"
-    ],
-    "name:por_x_preferred":[
-        "Moroto"
-    ],
-    "name:ron_x_preferred":[
-        "Districtul Moroto"
-    ],
-    "name:rus_x_preferred":[
-        "\u041c\u043e\u0440\u043e\u0442\u043e"
-    ],
-    "name:sin_x_preferred":[
-        "\u0db8\u0ddc\u0dbb\u0ddc\u0da7\u0ddd \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Distrito de Moroto"
-    ],
-    "name:swa_x_preferred":[
-        "Wilaya ya Moroto"
-    ],
-    "name:swe_x_preferred":[
-        "Morotodistriktet"
-    ],
-    "name:tam_x_preferred":[
-        "\u0bae\u0bcb\u0bb0\u0bcb\u0b9f\u0bcb \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c2e\u0c4a\u0c30\u0c4b\u0c1f\u0c4b \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e42\u0e21\u0e42\u0e23\u0e42\u0e15\u0e49"
-    ],
-    "name:tur_x_preferred":[
-        "Morota District"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0420\u0430\u0439\u043e\u043d \u041c\u043e\u0440\u043e\u0442\u043e"
-    ],
     "name:urd_x_preferred":[
         "\u0646\u0627\u067e\u0627\u06a9\u060c \u06cc\u0648\u06af\u0646\u0688\u0627"
-    ],
-    "name:urd_x_variant":[
-        "\u0645\u0648\u0631\u0648\u062a\u0648 \u0636\u0644\u0639"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1eadn Moroto"
-    ],
-    "name:zho_x_preferred":[
-        "\u83ab\u7f85\u6258\u5340"
-    ],
-    "name:zul_x_preferred":[
-        "Moroto District"
     ],
     "qs:a0":"Uganda",
     "qs:a0_lc":"UG",
@@ -218,11 +89,12 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"UGG8",
+        "gn:id":8030561,
         "gp:id":20070435,
         "hasc:id":"UG.NQ",
         "iso:code":"UG-328",
         "iso:id":"UG-328",
-        "wd:id":"Q1375850"
+        "wd:id":"Q3539495"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"UG",
@@ -246,7 +118,7 @@
         "swa",
         "eng"
     ],
-    "wof:lastmodified":1695884915,
+    "wof:lastmodified":1796118347,
     "wof:name":"Napak",
     "wof:parent_id":85632625,
     "wof:placetype":"region",
