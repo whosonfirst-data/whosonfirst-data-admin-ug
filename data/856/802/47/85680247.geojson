@@ -31,146 +31,23 @@
     "name:ara_x_preferred":[
         "\u0646\u0648\u0627\u064a\u0627"
     ],
-    "name:ara_x_variant":[
-        "\u0636\u0627\u062d\u064a\u0629 \u063a\u0648\u0644\u0648"
-    ],
-    "name:ben_x_preferred":[
-        "\u0997\u09c1\u09b2\u09cb \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:ceb_x_preferred":[
-        "Gulu District"
-    ],
-    "name:dan_x_preferred":[
-        "Gulu District"
-    ],
-    "name:deu_x_preferred":[
-        "Distrikt Gulu"
-    ],
-    "name:ell_x_preferred":[
-        "\u0393\u03ba\u03bf\u03c5\u03bb\u03bf\u03cd"
-    ],
     "name:eng_x_preferred":[
-        "Gulu"
-    ],
-    "name:eng_x_variant":[
-        "Gulu District"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u0627\u062d\u06cc\u0647 \u06af\u0648\u0644\u0648"
+        "Nwoya"
     ],
     "name:fin_x_preferred":[
         "Gulun kaupunginosa"
     ],
-    "name:fra_x_preferred":[
-        "Gulu"
-    ],
-    "name:guj_x_preferred":[
-        "\u0a97\u0ac1\u0ab2\u0ac1 \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
-    ],
     "name:heb_x_preferred":[
         "\u05e0\u05d5\u05d5\u05d9\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u0917\u0941\u0932\u0942 \u091c\u093f\u0932\u093e"
     ],
     "name:hun_x_preferred":[
         "Nwoya"
     ],
-    "name:ind_x_preferred":[
-        "Distrik Gulu"
-    ],
-    "name:ita_x_preferred":[
-        "Gulu"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30b0\u30eb\u770c"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c97\u0cc1\u0cb2\u0cc1 \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
     "name:kor_x_preferred":[
         "\uad74\ub8e8 \uad6c"
     ],
-    "name:kor_x_variant":[
-        "\uad74\ub8e8\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Gulu distrikts"
-    ],
-    "name:lit_x_preferred":[
-        "Gulu apskritis"
-    ],
-    "name:lug_x_preferred":[
-        "Gulu"
-    ],
-    "name:mar_x_preferred":[
-        "\u0917\u0941\u0932\u0942 \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:msa_x_preferred":[
-        "Gulu District"
-    ],
-    "name:nan_x_preferred":[
-        "Gulu Ko\u0101n"
-    ],
-    "name:nld_x_preferred":[
-        "Gulu"
-    ],
-    "name:nob_x_preferred":[
-        "Gulu"
-    ],
-    "name:pol_x_preferred":[
-        "Dystrykt Gulu"
-    ],
-    "name:por_x_preferred":[
-        "Gulu"
-    ],
-    "name:ron_x_preferred":[
-        "Districtul Gulu"
-    ],
-    "name:rus_x_preferred":[
-        "\u0413\u0443\u043b\u0443"
-    ],
-    "name:sin_x_preferred":[
-        "\u0d9c\u0dd4\u0dc5\u0dd4 \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Distrito de Gulu"
-    ],
-    "name:swa_x_preferred":[
-        "Wilaya ya Gulu"
-    ],
-    "name:swe_x_preferred":[
-        "Gulu"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b95\u0bc1\u0bb2\u0bc1 \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c17\u0c41\u0c32\u0c41 \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e01\u0e39\u0e25\u0e39"
-    ],
-    "name:tur_x_preferred":[
-        "Gulu District"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0413\u0443\u043b\u0443"
-    ],
     "name:urd_x_preferred":[
         "\u0646\u0648\u0648\u06cc\u0627"
-    ],
-    "name:urd_x_variant":[
-        "\u06af\u0648\u0644\u0648 \u0636\u0644\u0639"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1eadn Gulu"
-    ],
-    "name:zho_x_preferred":[
-        "\u53e4\u76e7\u5340"
-    ],
-    "name:zul_x_preferred":[
-        "Gulu District"
     ],
     "qs:a0":"Uganda",
     "qs:a0_lc":"UG",
@@ -212,11 +89,12 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"UGH2",
+        "gn:id":7869939,
         "gp:id":20070415,
         "hasc:id":"UG.NW",
         "iso:code":"UG-329",
         "iso:id":"UG-329",
-        "wd:id":"Q1028215"
+        "wd:id":"Q3539572"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"UG",
@@ -240,7 +118,7 @@
         "swa",
         "eng"
     ],
-    "wof:lastmodified":1695884916,
+    "wof:lastmodified":1796118347,
     "wof:name":"Nwoya",
     "wof:parent_id":85632625,
     "wof:placetype":"region",

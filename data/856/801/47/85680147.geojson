@@ -31,149 +31,23 @@
     "name:ara_x_preferred":[
         " \u0643\u064a\u062a\u062c\u0648\u0645"
     ],
-    "name:ara_x_variant":[
-        "\u0645\u0642\u0627\u0637\u0639\u0629 \u0643\u064a\u062a\u062c\u0648\u0645"
-    ],
-    "name:ben_x_preferred":[
-        "\u0995\u09bf\u099f\u0997\u09be\u09ae \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:ceb_x_preferred":[
-        "Kitgum District"
-    ],
-    "name:dan_x_preferred":[
-        "Kitgum District"
-    ],
-    "name:deu_x_preferred":[
-        "Distrikt Kitgum"
-    ],
-    "name:ell_x_preferred":[
-        "\u039a\u03b9\u03c4\u03b3\u03ba\u03bf\u03cd\u03bc"
-    ],
     "name:eng_x_preferred":[
-        "Kitgum"
-    ],
-    "name:eng_x_variant":[
-        "Kitgum District"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u0627\u062d\u06cc\u0647 \u06a9\u06cc\u062a\u06af\u0648\u0645"
+        "Lamwo"
     ],
     "name:fin_x_preferred":[
         "Kitgumin kaupunginosa"
     ],
-    "name:fra_x_preferred":[
-        "Kitgum"
-    ],
-    "name:guj_x_preferred":[
-        "\u0a95\u0abf\u0a9f\u0a97\u0aae \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
-    ],
     "name:heb_x_preferred":[
         "\u05dc\u05d0\u05de\u05d5\u05d5\u05b9"
-    ],
-    "name:hin_x_preferred":[
-        "\u0915\u093f\u091f\u0917\u0942\u0902 \u091c\u093f\u0932\u093e"
     ],
     "name:hun_x_preferred":[
         "Lamwo"
     ],
-    "name:ind_x_preferred":[
-        "Distrik Kitgum"
-    ],
-    "name:ita_x_preferred":[
-        "distretto di Kitgum"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30ad\u30c8\u30a5\u30b0\u30e0\u770c"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c95\u0cbf\u0c9f\u0ccd\u0c97\u0cc1\u0cae\u0ccd \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
     "name:kor_x_preferred":[
         "\ud0a4\ud2b8\uad7c \uad6c"
     ],
-    "name:kor_x_variant":[
-        "\ud0a4\ud2b8\uad7c\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Kitgumas distrikts"
-    ],
-    "name:lit_x_preferred":[
-        "Kitgumo apskritis"
-    ],
-    "name:lug_x_preferred":[
-        "Kitgum"
-    ],
-    "name:mar_x_preferred":[
-        "\u0915\u093f\u091f\u0917\u0942\u092e \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:msa_x_preferred":[
-        "Mukim Kitgum"
-    ],
-    "name:nan_x_preferred":[
-        "Kitgum Ko\u0101n"
-    ],
-    "name:nds_x_preferred":[
-        "Kitgum"
-    ],
-    "name:nld_x_preferred":[
-        "Kitgum"
-    ],
-    "name:nob_x_preferred":[
-        "Kitgum"
-    ],
-    "name:pol_x_preferred":[
-        "Dystrykt Kitgum"
-    ],
-    "name:por_x_preferred":[
-        "Distrito de Kitgum"
-    ],
-    "name:ron_x_preferred":[
-        "Districtul Kitgum"
-    ],
-    "name:rus_x_preferred":[
-        "\u041a\u0438\u0442\u0433\u0443\u043c"
-    ],
-    "name:sin_x_preferred":[
-        "\u0d9a\u0dd2\u0da7\u0dca\u0d9c\u0db8\u0dca \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Distrito de Kitgum"
-    ],
-    "name:swa_x_preferred":[
-        "Wilaya ya Kitgum"
-    ],
-    "name:swe_x_preferred":[
-        "Kitgum"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b95\u0bbf\u0b9f\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c15\u0c3f\u0c1f\u0c4d\u0c17\u0c41\u0c2e\u0c4d \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e2d\u0e33\u0e40\u0e20\u0e2d\u0e04\u0e34\u0e15\u0e01\u0e31\u0e21"
-    ],
-    "name:tur_x_preferred":[
-        "Kitgum District"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0420\u0430\u0439\u043e\u043d \u041a\u0456\u0442\u0433\u0443\u043c"
-    ],
     "name:urd_x_preferred":[
         "\u0644\u0627\u0645\u0648\u0648"
-    ],
-    "name:urd_x_variant":[
-        "\u06a9\u062a\u06af\u0648\u0645 \u0636\u0644\u0639"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1eadn Kitgum"
-    ],
-    "name:zho_x_preferred":[
-        "\u57fa\u7279\u53e4\u59c6\u5340"
-    ],
-    "name:zul_x_preferred":[
-        "Kitgum District"
     ],
     "qs:a0":"Uganda",
     "qs:a0_lc":"UG",
@@ -215,11 +89,12 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"UGG3",
+        "gn:id":8030562,
         "gp:id":20070428,
         "hasc:id":"UG.LM",
         "iso:code":"UG-327",
         "iso:id":"UG-327",
-        "wd:id":"Q500162"
+        "wd:id":"Q3539277"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"UG",
@@ -243,7 +118,7 @@
         "swa",
         "eng"
     ],
-    "wof:lastmodified":1695884918,
+    "wof:lastmodified":1796118347,
     "wof:name":"Lamwo",
     "wof:parent_id":85632625,
     "wof:placetype":"region",
